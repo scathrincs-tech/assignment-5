@@ -1,0 +1,27 @@
+/* Hero Section background */
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+              url('./images/light.jpeg') no-repeat center center/cover;
+}
+
+html, body {
+  height: 100%; 
+  margin: 0;
+}
+
+body {
+  background: url('./images/light.jpeg') no-repeat center center;
+  background-size: cover;  
+  background-attachment: fixed; 
+}
+
+/* Navbar hover effect */
+.navbar-nav .nav-link:hover {
+  color: #0d6dfd38;
+}
+
+/* Buttons */
+.btn-primary {
+  border-radius: 25px;
+  padding: 10px 25px;
+}
